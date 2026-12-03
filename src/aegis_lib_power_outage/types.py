@@ -48,7 +48,7 @@ class PowerOutageDistrict:
     name: str
     # 🔢 停電戸数 (出典が数値を出さない場合は None)
     households: int | None
-    # 🏷️ 表示用の戸数文字列 (例: "約200軒" / "10戸未満"。数値が無い場合は "")
+    # 🏷️ 表示用の戸数文字列 (例: "約200戸" / "10戸未満"。数値が無い場合は "")
     households_label: str
     # 🔢 「未満」表記かどうか (households は上限値として読む)
     less_than: bool
@@ -75,7 +75,7 @@ class PowerOutageMunicipality:
     name: str
     # 🔢 停電戸数 (出典が市区町村別の数値を出さない場合は None)
     households: int | None
-    # 🏷️ 表示用の戸数文字列 (例: "約1,200軒" / "10戸未満")
+    # 🏷️ 表示用の戸数文字列 (例: "約1,200戸" / "10戸未満")
     households_label: str
     # 🔢 「未満」表記かどうか (households は上限値として読む)
     less_than: bool
@@ -184,7 +184,7 @@ class PowerOutageDraft:
     # 🔢 県内の合計停電戸数 (出典の公表値の合計。丸め・未満を含む
     # ため目安値。数値が1件も取れない場合は None)
     total_households: int | None
-    # 🏷️ 合計の表示用文字列 (例: "約1,240軒"。合計が None の場合は "")
+    # 🏷️ 合計の表示用文字列 (例: "約1,240戸"。合計が None の場合は "")
     total_households_label: str
     # 🕐 出典データの時点 (ISO 8601。出典に時刻が無い場合は None)
     reported_at: str | None

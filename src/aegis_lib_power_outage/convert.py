@@ -98,7 +98,11 @@ def format_household_label(
     unit: str,
     approx: bool,
 ) -> str:
-    """戸数の表示文字列を作る (例: 約1,200軒 / 10戸未満)。"""
+    """戸数の表示文字列を作る (例: 約1,200戸 / 10戸未満)。
+
+    数値だけの出典から生成するラベルの単位は、全事業者で
+    「戸」に統一する (監査 F9: 合計の「軒」と市区町村の「戸」の混在解消)。
+    """
     if households <= 0:
         return ""
     return (
@@ -109,7 +113,7 @@ def format_household_label(
 
 def parse_household_label(
     raw: str,
-    default_unit: str = "軒",
+    default_unit: str = "戸",
 ) -> HouseholdCount:
     """戸数表記 ("約200軒" / "10戸未満" / "-" など) を解釈する。
 
@@ -264,7 +268,7 @@ def parse_tepco_pref_xml(
             ParsedMunicipality(
                 name=name,
                 households=households,
-                households_label=format_household_label(households, False, "軒", True),
+                households_label=format_household_label(households, False, "戸", True),
                 less_than=False,
                 detail_ref=m.group(1),
             )
@@ -313,7 +317,7 @@ def parse_tepco_city_xml(xml: str) -> OutageParse[list[ParsedDistrict]]:
             ParsedDistrict(
                 name=name,
                 households=households,
-                households_label=format_household_label(households, False, "軒", True),
+                households_label=format_household_label(households, False, "戸", True),
                 less_than=False,
             )
         )
@@ -789,7 +793,7 @@ def parse_tohoku_pref_json(
             ParsedMunicipality(
                 name=d["name"],
                 households=count,
-                households_label=format_household_label(count, False, "軒", True),
+                households_label=format_household_label(count, False, "戸", True),
                 less_than=False,
                 detail_ref=d["code"] if isinstance(d.get("code"), str) else None,
             )
@@ -836,7 +840,7 @@ def parse_tohoku_city_json(text: str) -> OutageParse[list[ParsedDistrict]]:
                 name=name,
                 households=households,
                 households_label=(
-                    format_household_label(households, False, "軒", True)
+                    format_household_label(households, False, "戸", True)
                     if households is not None
                     else ""
                 ),
@@ -965,7 +969,8 @@ def parse_chuden_page(
 # 📌 各ノードは { code, name, number, lessthan, children }。
 # number は軒数 (未集計は None)、lessthan は「10軒未満」の印。
 # 表示側の translateNum は number<10 または lessthan=1 を
-# 「10軒未満」と訳すため、こちらも同じ規則で寄せる。
+# 「10軒未満」と訳す。こちらも閾値の規則は同じに寄せるが、
+# 単位は生成ラベルの統一 (監査 F9) で「戸」とする。
 # 📌 木は停電中の地域だけが載る (00.json が {} = 全域停電なし)。
 # 県別ファイルはその県に停電があるときだけ生成されるようで、
 # 停電のない県のファイルは 404 になることがある (実測)。
@@ -997,8 +1002,8 @@ def _kansai_household_label(households: int | None, less_than: bool) -> str:
     if households is None:
         return ""
     if less_than or households < 10:
-        return "10軒未満"
-    return format_household_label(households, False, "軒", True)
+        return "10戸未満"
+    return format_household_label(households, False, "戸", True)
 
 
 def _kansai_node(raw: object, depth: int) -> KansaiAreaNode | str:
@@ -1256,10 +1261,10 @@ def parse_okiden_map_xml(xml: str) -> OutageParse[ParsedPrefectureOutage]:
                         households_label=(
                             ""
                             if k_households is None
-                            else "10軒未満"
+                            else "10戸未満"
                             if less_than
                             else format_household_label(
-                                k_households, False, "軒", True
+                                k_households, False, "戸", True
                             )
                         ),
                         less_than=less_than,
@@ -1272,7 +1277,7 @@ def parse_okiden_map_xml(xml: str) -> OutageParse[ParsedPrefectureOutage]:
                 households_label=(
                     ""
                     if households == 0
-                    else format_household_label(households, False, "軒", True)
+                    else format_household_label(households, False, "戸", True)
                 ),
                 less_than=False,
                 districts=districts,

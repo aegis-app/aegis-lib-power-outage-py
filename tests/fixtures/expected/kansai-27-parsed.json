@@ -3,20 +3,20 @@
   {
    "name": "大阪市",
    "households": 210,
-   "householdsLabel": "約210軒",
+   "householdsLabel": "約210戸",
    "lessThan": false,
    "districts": []
   },
   {
    "name": "堺市",
    "households": 60,
-   "householdsLabel": "約60軒",
+   "householdsLabel": "約60戸",
    "lessThan": false,
    "districts": [
     {
      "name": "堺区",
      "households": 60,
-     "householdsLabel": "約60軒",
+     "householdsLabel": "約60戸",
      "lessThan": false
     }
    ]
@@ -24,19 +24,19 @@
   {
    "name": "豊中市",
    "households": 50,
-   "householdsLabel": "約50軒",
+   "householdsLabel": "約50戸",
    "lessThan": false,
    "districts": [
     {
      "name": "本町",
      "households": 30,
-     "householdsLabel": "約30軒",
+     "householdsLabel": "約30戸",
      "lessThan": false
     },
     {
      "name": "新千里東町",
      "households": 20,
-     "householdsLabel": "約20軒",
+     "householdsLabel": "約20戸",
      "lessThan": false
     }
    ]
@@ -44,7 +44,7 @@
   {
    "name": "島本町",
    "households": 5,
-   "householdsLabel": "10軒未満",
+   "householdsLabel": "10戸未満",
    "lessThan": true,
    "districts": []
   },

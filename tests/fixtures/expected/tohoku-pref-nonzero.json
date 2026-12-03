@@ -5,7 +5,7 @@
    {
     "name": "仙台市青葉区",
     "households": 120,
-    "householdsLabel": "約120軒",
+    "householdsLabel": "約120戸",
     "lessThan": false,
     "detailRef": "04101"
    },
@@ -40,7 +40,7 @@
    {
     "name": "石巻市",
     "households": 45,
-    "householdsLabel": "約45軒",
+    "householdsLabel": "約45戸",
     "lessThan": false,
     "detailRef": "04202"
    },

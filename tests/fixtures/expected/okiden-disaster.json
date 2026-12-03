@@ -5,13 +5,13 @@
    {
     "name": "名護市",
     "households": 2400,
-    "householdsLabel": "約2,400軒",
+    "householdsLabel": "約2,400戸",
     "lessThan": false,
     "districts": [
      {
       "name": "大中1丁目",
       "households": 2400,
-      "householdsLabel": "約2,400軒",
+      "householdsLabel": "約2,400戸",
       "lessThan": false
      }
     ]

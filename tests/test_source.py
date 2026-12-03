@@ -252,7 +252,9 @@ class PowerOutageSourceTest(unittest.TestCase):
         self.assertEqual(draft.utility_name, "東京電力パワーグリッド")
         self.assertEqual(draft.status, "ongoing")
         self.assertEqual(draft.total_households, 20)
-        self.assertEqual(draft.total_households_label, "約20軒")
+        self.assertEqual(draft.total_households_label, "約20戸")
+        # 📌 市区町村側の生成ラベルも「戸」で、合計と単位がそろう (監査 F9)
+        self.assertEqual(draft.municipalities[0].households_label, "約20戸")
         self.assertEqual(draft.reported_at, "2026-12-02T22:44:00+09:00")
         self.assertEqual(
             draft.source_url,
@@ -377,7 +379,7 @@ class PowerOutageSourceTest(unittest.TestCase):
                 {
                     "name": "テスト地区",
                     "households": 50,
-                    "householdsLabel": "約50軒",
+                    "householdsLabel": "約50戸",
                     "lessThan": False,
                 }
             ],
@@ -510,9 +512,10 @@ class PowerOutageSourceTest(unittest.TestCase):
         self.assertEqual(draft.pref_name, "山口県")
         self.assertEqual(draft.status, "ongoing")
         self.assertEqual(draft.total_households, 170)
-        # 📌 合計の表示ラベルは _to_draft が全事業者で「軒」に統一する
-        # (市区町村側のラベルは出典の単位「戸」のまま)
-        self.assertEqual(draft.total_households_label, "約170軒")
+        # 📌 合計の表示ラベルは _to_draft が全事業者で「戸」に統一する
+        # (市区町村側のラベルも出典の単位「戸」で、合計と単位がそろう。監査 F9)
+        self.assertEqual(draft.total_households_label, "約170戸")
+        self.assertEqual(draft.municipalities[0].households_label, "約170戸")
         self.assertEqual(draft.reported_at, "2026-12-03T05:35:00+09:00")
         self.assertEqual(draft.source_url, CHUGOKU_YAMAGUCHI_URL)
         self.assertEqual(len(draft.municipalities), 1)

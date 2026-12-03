@@ -305,7 +305,7 @@ def _to_draft(
         municipalities=municipalities,
         total_households=total,
         total_households_label=(
-            format_household_label(total, False, "軒", True)
+            format_household_label(total, False, "戸", True)
             if total is not None and total > 0
             else ""
         ),
