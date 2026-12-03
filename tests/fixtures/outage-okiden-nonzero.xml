@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pref_okinawa>
+<result_info>
+<result_type>0</result_type>
+</result_info>
+<common_info>
+<title>停電に関するお知らせ</title>
+<datetime>2026年12月2日 19時現在</datetime>
+<comment>停電戸数等の情報は以下画面にてお知らせいたします。</comment>
+<cmn_disaster_flg>0</cmn_disaster_flg>
+<cmn_normal_powercut_flg>1</cmn_normal_powercut_flg>
+</common_info>
+<pref_power_cut_house>150</pref_power_cut_house>
+<pref_power_cut_house_disa>0</pref_power_cut_house_disa>
+<pref_power_cut_percent>0.0</pref_power_cut_percent>
+<pref_power_cut_percent_disa>0.0</pref_power_cut_percent_disa>
+<pref_number_of_house>662,240</pref_number_of_house>
+<area name="本島中南部" code="1">
+<area_power_cut_house>150</area_power_cut_house>
+<area_power_cut_percent>0.1</area_power_cut_percent>
+<area_power_cut_house_disa>0</area_power_cut_house_disa>
+<area_power_cut_percent_disa>0.0</area_power_cut_percent_disa>
+<town name="那覇市" code="47201" color="#ff0000" disaster_flg="0">
+<power_cut_house>120</power_cut_house>
+<power_cut_percent>0.3</power_cut_percent>
+<power_cut_house_disa>0</power_cut_house_disa>
+<power_cut_percent_disa>0.0</power_cut_percent_disa>
+<restoration>復旧作業中</restoration>
+<rest_status>作業中</rest_status>
+<oaza name="首里汀良町" code="47201001" disaster_flg="0">
+<koaza name="1丁目" code="47201001001" k_tdnDate="2026/12/02" k_tdnTime="18:42" k_tdnStNum="80" k_tdnNum="70" k_restore="" k_status="" k_equip="" k_reason=""/>
+<koaza name="2丁目" code="47201001002" k_tdnDate="2026/12/02" k_tdnTime="18:42" k_tdnStNum="5" k_tdnNum="5" k_restore="" k_status="" k_equip="" k_reason=""/>
+</oaza>
+<oaza name="真嘉比" code="47201002" disaster_flg="0">
+<koaza name="古島" code="47201002001" k_tdnDate="2026/12/02" k_tdnTime="18:42" k_tdnStNum="45" k_tdnNum="45" k_restore="" k_status="" k_equip="" k_reason=""/>
+</oaza>
+</town>
+<town name="浦添市" code="47208" color="#ff0000" disaster_flg="0">
+<power_cut_house>30</power_cut_house>
+<power_cut_percent>0.1</power_cut_percent>
+<power_cut_house_disa>0</power_cut_house_disa>
+<power_cut_percent_disa>0.0</power_cut_percent_disa>
+<restoration>復旧作業中</restoration>
+<rest_status>作業中</rest_status>
+<oaza name="宮城" code="47208001" disaster_flg="0">
+<koaza name="1丁目" code="47208001001" k_tdnDate="2026/12/02" k_tdnTime="18:50" k_tdnStNum="30" k_tdnNum="30" k_restore="" k_status="" k_equip="" k_reason=""/>
+</oaza>
+</town>
+</area>
+</pref_okinawa>

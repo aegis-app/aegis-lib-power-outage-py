@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "value": {
+  "20": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "21": {
+   "municipalities": [
+    {
+     "name": "郡上市",
+     "households": 10,
+     "householdsLabel": "10戸未満",
+     "lessThan": true,
+     "districts": [
+      {
+       "name": "白鳥町 前谷",
+       "households": null,
+       "householdsLabel": "",
+       "lessThan": false
+      },
+      {
+       "name": "高鷲町 鷲見",
+       "households": null,
+       "householdsLabel": "",
+       "lessThan": false
+      }
+     ]
+    },
+    {
+     "name": "高山市",
+     "households": 30,
+     "householdsLabel": "約30戸",
+     "lessThan": false,
+     "districts": [
+      {
+       "name": "上宝町 鼠餅",
+       "households": null,
+       "householdsLabel": "",
+       "lessThan": false
+      },
+      {
+       "name": "荘川町 新渕",
+       "households": null,
+       "householdsLabel": "",
+       "lessThan": false
+      },
+      {
+       "name": "荘川町 惣則",
+       "households": null,
+       "householdsLabel": "",
+       "lessThan": false
+      }
+     ]
+    }
+   ],
+   "totalHouseholds": 40,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "22": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "23": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "24": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  }
+ }
+}

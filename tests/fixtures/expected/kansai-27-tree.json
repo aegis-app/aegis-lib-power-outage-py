@@ -1,0 +1,69 @@
+{
+ "ok": true,
+ "value": {
+  "code": "27",
+  "name": "大阪府",
+  "households": 330,
+  "lessThan": false,
+  "children": [
+   {
+    "code": "27100",
+    "name": "大阪市",
+    "households": 210,
+    "lessThan": false,
+    "children": []
+   },
+   {
+    "code": "27140",
+    "name": "堺市",
+    "households": 60,
+    "lessThan": false,
+    "children": [
+     {
+      "code": "271410",
+      "name": "堺区",
+      "households": 60,
+      "lessThan": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "code": "27203",
+    "name": "豊中市",
+    "households": 50,
+    "lessThan": false,
+    "children": [
+     {
+      "code": "27203001",
+      "name": "本町",
+      "households": 30,
+      "lessThan": false,
+      "children": []
+     },
+     {
+      "code": "27203002",
+      "name": "新千里東町",
+      "households": 20,
+      "lessThan": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "code": "27321",
+    "name": "島本町",
+    "households": 5,
+    "lessThan": true,
+    "children": []
+   },
+   {
+    "code": "27301",
+    "name": "能勢町",
+    "households": null,
+    "lessThan": false,
+    "children": []
+   }
+  ]
+ }
+}

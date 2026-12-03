@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "むかわ町",
+    "households": 30,
+    "householdsLabel": "約30戸",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "穂別稲里",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     }
+    ]
+   }
+  ],
+  "totalHouseholds": 30,
+  "reportedAt": "2025-02-15T15:55:00+09:00"
+ }
+}

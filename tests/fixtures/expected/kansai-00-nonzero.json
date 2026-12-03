@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "value": {
+  "code": "00",
+  "name": "関西エリア全域",
+  "households": 330,
+  "lessThan": false,
+  "children": [
+   {
+    "code": "27",
+    "name": "大阪府",
+    "households": 330,
+    "lessThan": false,
+    "children": []
+   }
+  ]
+ }
+}

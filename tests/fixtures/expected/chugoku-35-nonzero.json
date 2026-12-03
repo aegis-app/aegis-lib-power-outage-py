@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "周南市",
+    "households": 170,
+    "householdsLabel": "約170戸",
+    "lessThan": false,
+    "detailRef": "35215"
+   }
+  ],
+  "totalHouseholds": 170,
+  "reportedAt": "2026-12-03T05:35:00+09:00"
+ }
+}

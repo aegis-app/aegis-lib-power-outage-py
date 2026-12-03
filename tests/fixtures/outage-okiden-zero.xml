@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pref_okinawa>
+<result_info>
+<result_type>0</result_type>
+</result_info>
+<common_info>
+<title>停電に関するお知らせ</title>
+<datetime>現在の停電状況</datetime>
+<comment>停電戸数等の情報は以下画面にてお知らせいたします。</comment>
+<cmn_disaster_flg>0</cmn_disaster_flg>
+<cmn_normal_powercut_flg>0</cmn_normal_powercut_flg>
+</common_info>
+<pref_power_cut_house>0</pref_power_cut_house>
+<pref_power_cut_house_disa>0</pref_power_cut_house_disa>
+<pref_power_cut_percent>0.0</pref_power_cut_percent>
+<pref_power_cut_percent_disa>0.0</pref_power_cut_percent_disa>
+<pref_number_of_house>662,240</pref_number_of_house>
+</pref_okinawa>

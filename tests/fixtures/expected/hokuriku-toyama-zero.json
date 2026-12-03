@@ -1,0 +1,114 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "富山市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_201.html"
+   },
+   {
+    "name": "高岡市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_202.html"
+   },
+   {
+    "name": "魚津市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_204.html"
+   },
+   {
+    "name": "氷見市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_205.html"
+   },
+   {
+    "name": "滑川市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_206.html"
+   },
+   {
+    "name": "黒部市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_207.html"
+   },
+   {
+    "name": "砺波市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_208.html"
+   },
+   {
+    "name": "小矢部市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_209.html"
+   },
+   {
+    "name": "南砺市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_210.html"
+   },
+   {
+    "name": "射水市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_211.html"
+   },
+   {
+    "name": "舟橋村",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_321.html"
+   },
+   {
+    "name": "上市町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_322.html"
+   },
+   {
+    "name": "立山町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_323.html"
+   },
+   {
+    "name": "入善町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_342.html"
+   },
+   {
+    "name": "朝日町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "otj050_16_343.html"
+   }
+  ],
+  "totalHouseholds": 0,
+  "reportedAt": null
+ }
+}

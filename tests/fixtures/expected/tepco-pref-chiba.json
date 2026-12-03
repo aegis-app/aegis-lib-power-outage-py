@@ -1,0 +1,422 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "旭市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12215000000"
+   },
+   {
+    "name": "我孫子市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12222000000"
+   },
+   {
+    "name": "いすみ市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12238000000"
+   },
+   {
+    "name": "市川市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12203000000"
+   },
+   {
+    "name": "一宮町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12421000000"
+   },
+   {
+    "name": "市原市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12219000000"
+   },
+   {
+    "name": "印西市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12231000000"
+   },
+   {
+    "name": "浦安市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12227000000"
+   },
+   {
+    "name": "大網白里市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12239000000"
+   },
+   {
+    "name": "大多喜町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12441000000"
+   },
+   {
+    "name": "御宿町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12443000000"
+   },
+   {
+    "name": "柏市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12217000000"
+   },
+   {
+    "name": "勝浦市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12218000000"
+   },
+   {
+    "name": "香取市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12236000000"
+   },
+   {
+    "name": "鎌ケ谷市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12224000000"
+   },
+   {
+    "name": "鴨川市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12223000000"
+   },
+   {
+    "name": "木更津市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12206000000"
+   },
+   {
+    "name": "君津市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12225000000"
+   },
+   {
+    "name": "鋸南町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12463000000"
+   },
+   {
+    "name": "九十九里町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12403000000"
+   },
+   {
+    "name": "神崎町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12342000000"
+   },
+   {
+    "name": "栄町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12329000000"
+   },
+   {
+    "name": "佐倉市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12212000000"
+   },
+   {
+    "name": "山武市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12237000000"
+   },
+   {
+    "name": "酒々井町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12322000000"
+   },
+   {
+    "name": "芝山町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12409000000"
+   },
+   {
+    "name": "白子町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12424000000"
+   },
+   {
+    "name": "白井市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12232000000"
+   },
+   {
+    "name": "匝瑳市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12235000000"
+   },
+   {
+    "name": "袖ケ浦市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12229000000"
+   },
+   {
+    "name": "多古町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12347000000"
+   },
+   {
+    "name": "館山市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12205000000"
+   },
+   {
+    "name": "千葉市稲毛区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12103000000"
+   },
+   {
+    "name": "千葉市中央区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12101000000"
+   },
+   {
+    "name": "千葉市花見川区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12102000000"
+   },
+   {
+    "name": "千葉市緑区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12105000000"
+   },
+   {
+    "name": "千葉市美浜区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12106000000"
+   },
+   {
+    "name": "千葉市若葉区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12104000000"
+   },
+   {
+    "name": "銚子市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12202000000"
+   },
+   {
+    "name": "長生村",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12423000000"
+   },
+   {
+    "name": "長南町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12427000000"
+   },
+   {
+    "name": "東金市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12213000000"
+   },
+   {
+    "name": "東庄町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12349000000"
+   },
+   {
+    "name": "富里市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12233000000"
+   },
+   {
+    "name": "長柄町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12426000000"
+   },
+   {
+    "name": "流山市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12220000000"
+   },
+   {
+    "name": "習志野市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12216000000"
+   },
+   {
+    "name": "成田市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12211000000"
+   },
+   {
+    "name": "野田市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12208000000"
+   },
+   {
+    "name": "富津市",
+    "households": 20,
+    "householdsLabel": "約20軒",
+    "lessThan": false,
+    "detailRef": "12226000000"
+   },
+   {
+    "name": "船橋市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12204000000"
+   },
+   {
+    "name": "松戸市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12207000000"
+   },
+   {
+    "name": "南房総市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12234000000"
+   },
+   {
+    "name": "睦沢町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12422000000"
+   },
+   {
+    "name": "茂原市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12210000000"
+   },
+   {
+    "name": "八街市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12230000000"
+   },
+   {
+    "name": "八千代市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12221000000"
+   },
+   {
+    "name": "横芝光町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12410000000"
+   },
+   {
+    "name": "四街道市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "12228000000"
+   }
+  ],
+  "totalHouseholds": 20,
+  "reportedAt": "2026-12-02T22:44:00+09:00"
+ }
+}

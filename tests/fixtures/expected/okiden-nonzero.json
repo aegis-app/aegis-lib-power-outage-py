@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "那覇市",
+    "households": 120,
+    "householdsLabel": "約120軒",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "首里汀良町1丁目",
+      "households": 70,
+      "householdsLabel": "約70軒",
+      "lessThan": false
+     },
+     {
+      "name": "首里汀良町2丁目",
+      "households": 5,
+      "householdsLabel": "10軒未満",
+      "lessThan": true
+     },
+     {
+      "name": "古島",
+      "households": 45,
+      "householdsLabel": "約45軒",
+      "lessThan": false
+     }
+    ]
+   },
+   {
+    "name": "浦添市",
+    "households": 30,
+    "householdsLabel": "約30軒",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "宮城1丁目",
+      "households": 30,
+      "householdsLabel": "約30軒",
+      "lessThan": false
+     }
+    ]
+   }
+  ],
+  "totalHouseholds": 150,
+  "reportedAt": "2026-12-02T19:00:00+09:00"
+ }
+}

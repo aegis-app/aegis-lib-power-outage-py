@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "value": {
+  "20": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "21": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "22": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "23": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  },
+  "24": {
+   "municipalities": [],
+   "totalHouseholds": 0,
+   "reportedAt": "2026-12-02T18:00:00+09:00"
+  }
+ }
+}

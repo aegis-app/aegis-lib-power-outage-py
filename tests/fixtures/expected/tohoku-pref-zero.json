@@ -1,0 +1,282 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "仙台市青葉区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04101"
+   },
+   {
+    "name": "仙台市宮城野区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04102"
+   },
+   {
+    "name": "仙台市若林区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04103"
+   },
+   {
+    "name": "仙台市太白区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04104"
+   },
+   {
+    "name": "仙台市泉区",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04105"
+   },
+   {
+    "name": "石巻市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04202"
+   },
+   {
+    "name": "塩竈市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04203"
+   },
+   {
+    "name": "気仙沼市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04205"
+   },
+   {
+    "name": "白石市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04206"
+   },
+   {
+    "name": "名取市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04207"
+   },
+   {
+    "name": "角田市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04208"
+   },
+   {
+    "name": "多賀城市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04209"
+   },
+   {
+    "name": "岩沼市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04211"
+   },
+   {
+    "name": "登米市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04212"
+   },
+   {
+    "name": "栗原市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04213"
+   },
+   {
+    "name": "東松島市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04214"
+   },
+   {
+    "name": "大崎市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04215"
+   },
+   {
+    "name": "富谷市",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04216"
+   },
+   {
+    "name": "刈田郡蔵王町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04301"
+   },
+   {
+    "name": "刈田郡七ヶ宿町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04302"
+   },
+   {
+    "name": "柴田郡大河原町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04321"
+   },
+   {
+    "name": "柴田郡村田町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04322"
+   },
+   {
+    "name": "柴田郡柴田町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04323"
+   },
+   {
+    "name": "柴田郡川崎町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04324"
+   },
+   {
+    "name": "伊具郡丸森町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04341"
+   },
+   {
+    "name": "亘理郡亘理町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04361"
+   },
+   {
+    "name": "亘理郡山元町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04362"
+   },
+   {
+    "name": "宮城郡松島町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04401"
+   },
+   {
+    "name": "宮城郡七ヶ浜町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04404"
+   },
+   {
+    "name": "宮城郡利府町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04406"
+   },
+   {
+    "name": "黒川郡大和町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04421"
+   },
+   {
+    "name": "黒川郡大郷町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04422"
+   },
+   {
+    "name": "黒川郡大衡村",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04424"
+   },
+   {
+    "name": "加美郡色麻町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04444"
+   },
+   {
+    "name": "加美郡加美町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04445"
+   },
+   {
+    "name": "遠田郡涌谷町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04501"
+   },
+   {
+    "name": "遠田郡美里町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04505"
+   },
+   {
+    "name": "牡鹿郡女川町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04581"
+   },
+   {
+    "name": "本吉郡南三陸町",
+    "households": 0,
+    "householdsLabel": "",
+    "lessThan": false,
+    "detailRef": "04606"
+   }
+  ],
+  "totalHouseholds": 0,
+  "reportedAt": "2026-12-02T18:35:00+09:00"
+ }
+}

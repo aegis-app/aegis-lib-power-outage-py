@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "名護市",
+    "households": 2400,
+    "householdsLabel": "約2,400軒",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "大中1丁目",
+      "households": 2400,
+      "householdsLabel": "約2,400軒",
+      "lessThan": false
+     }
+    ]
+   }
+  ],
+  "totalHouseholds": 2400,
+  "reportedAt": "2026-12-02T19:00:00+09:00"
+ }
+}

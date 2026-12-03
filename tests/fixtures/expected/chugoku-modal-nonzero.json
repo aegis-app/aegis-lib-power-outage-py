@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "value": [
+  {
+   "name": "大字大道理",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字大道理字大久保",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字大道理字田代上",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字大道理字田代下",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字大向",
+   "households": 40,
+   "householdsLabel": "約40戸",
+   "lessThan": false
+  },
+  {
+   "name": "大字大向字石の原",
+   "households": 20,
+   "householdsLabel": "約20戸",
+   "lessThan": false
+  },
+  {
+   "name": "大字大向字二俣下",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字鹿野上上渋川",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字鹿野下",
+   "households": 30,
+   "householdsLabel": "約30戸",
+   "lessThan": false
+  },
+  {
+   "name": "大字鹿野下大泉",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "name": "大字鹿野下小泉",
+   "households": 20,
+   "householdsLabel": "約20戸",
+   "lessThan": false
+  },
+  {
+   "name": "大字鹿野下垂門",
+   "households": 30,
+   "householdsLabel": "約30戸",
+   "lessThan": false
+  },
+  {
+   "name": "大字鹿野下細野",
+   "households": 10,
+   "householdsLabel": "10戸未満",
+   "lessThan": true
+  }
+ ]
+}

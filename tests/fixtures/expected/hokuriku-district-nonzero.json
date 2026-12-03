@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "value": [
+  {
+   "name": "呉羽町",
+   "households": 300,
+   "householdsLabel": "約300戸",
+   "lessThan": false
+  },
+  {
+   "name": "五福",
+   "households": 200,
+   "householdsLabel": "約200戸",
+   "lessThan": false
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "householdLabels": [
+  {
+   "households": 200,
+   "label": "約200軒",
+   "lessThan": false
+  },
+  {
+   "households": 10,
+   "label": "10戸未満",
+   "lessThan": true
+  },
+  {
+   "households": 1600,
+   "label": "約1,600戸",
+   "lessThan": false
+  },
+  {
+   "households": 0,
+   "label": "",
+   "lessThan": false
+  },
+  {
+   "households": 0,
+   "label": "",
+   "lessThan": false
+  },
+  {
+   "households": 0,
+   "label": "",
+   "lessThan": false
+  },
+  {
+   "households": null,
+   "label": "調査中",
+   "lessThan": false
+  },
+  {
+   "households": 500,
+   "label": "約500戸",
+   "lessThan": false
+  },
+  {
+   "households": 170,
+   "label": "約170戸",
+   "lessThan": false
+  },
+  {
+   "households": 10,
+   "label": "10軒未満",
+   "lessThan": true
+  }
+ ],
+ "formatLabels": [
+  "約1,200軒",
+  "10戸未満",
+  "",
+  "約20軒"
+ ],
+ "deviations": [
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false
+ ],
+ "sums": [
+  15,
+  null,
+  null
+ ],
+ "jstIso": "2026-12-02T18:35:00+09:00",
+ "japaneseDateTimes": [
+  "2026-12-02T18:35:00+09:00",
+  "2026-12-02T18:00:00+09:00",
+  null
+ ],
+ "tepcoUpdatedAt": [
+  "2026-12-02T22:44:00+09:00",
+  null
+ ],
+ "kyudenReleaseDate": "2026-12-02T18:50:00+09:00",
+ "kansaiLastModified": [
+  "2026-12-02T19:28:00+09:00",
+  null,
+  null
+ ],
+ "okidenDatetimes": [
+  "2026-12-02T19:00:00+09:00",
+  "2026-12-02T19:05:00+09:00",
+  null
+ ],
+ "tableRows": [
+  [
+   "a"
+  ],
+  [
+   "1",
+   "2"
+  ]
+ ]
+}

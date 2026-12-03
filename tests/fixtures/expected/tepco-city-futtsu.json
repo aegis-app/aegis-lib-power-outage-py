@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "value": [
+  {
+   "name": "金谷",
+   "households": 20,
+   "householdsLabel": "約20軒",
+   "lessThan": false
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "ok": true,
+ "value": {
+  "municipalities": [
+   {
+    "name": "三豊市",
+    "households": 860,
+    "householdsLabel": "約860戸",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "財田町 財田上",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 上麻",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 上勝間",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 佐股",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 下麻",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 下勝間",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "山本町 神田",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 佐股",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "高瀬町 上高瀬",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     }
+    ]
+   },
+   {
+    "name": "高松市",
+    "households": 120,
+    "householdsLabel": "約120戸",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "中山町",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     },
+     {
+      "name": "塩江町 安原下",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     }
+    ]
+   },
+   {
+    "name": "坂出市",
+    "households": 10,
+    "householdsLabel": "約10戸未満",
+    "lessThan": true,
+    "districts": [
+     {
+      "name": "府中町",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     }
+    ]
+   },
+   {
+    "name": "観音寺市",
+    "households": 70,
+    "householdsLabel": "約70戸",
+    "lessThan": false,
+    "districts": [
+     {
+      "name": "伊吹町",
+      "households": null,
+      "householdsLabel": "",
+      "lessThan": false
+     }
+    ]
+   }
+  ],
+  "totalHouseholds": 1090,
+  "reportedAt": "2026-06-03T00:40:00+09:00"
+ }
+}

@@ -1,0 +1,33 @@
+{
+"time": "2026年12月2日 18:40 現在",
+"breadcrumb": [
+{
+"title": "トップページ",
+"link": "/"
+},
+{
+"title": "停電情報",
+"link": "/teideninfo/"
+},
+{
+"title": "宮城県",
+"link": "/teideninfo/city.html",
+"queries": [{
+"key": "pref",
+"value": "04"
+}]
+},
+{
+"title": "仙台市青葉区",
+"link": null
+}
+],
+"pref_code": "04",
+"pref_name": "宮城県",
+"city_code": "101",
+"city_name": "仙台市青葉区",
+"total": 0,
+"prefix": "約",
+"unit": "軒",
+"details": []
+}

@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "value": {
+  "code": "27100",
+  "name": "大阪市",
+  "households": 210,
+  "lessThan": false,
+  "children": [
+   {
+    "code": "27102",
+    "name": "北区",
+    "households": 120,
+    "lessThan": false,
+    "children": []
+   },
+   {
+    "code": "27107",
+    "name": "中央区",
+    "households": 90,
+    "lessThan": false,
+    "children": []
+   }
+  ]
+ }
+}

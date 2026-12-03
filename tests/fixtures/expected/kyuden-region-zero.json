@@ -1,0 +1,143 @@
+{
+ "ok": true,
+ "value": [
+  {
+   "name": "福岡市　東区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　博多区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　中央区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　南区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　西区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　城南区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福岡市　早良区",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "筑紫野市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "春日市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "大野城市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "宗像市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "太宰府市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "古賀市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "福津市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "糸島市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "那珂川市",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "宇美町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "篠栗町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "志免町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "須惠町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "新宮町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "久山町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  },
+  {
+   "name": "粕屋町",
+   "households": 0,
+   "householdsLabel": "",
+   "lessThan": false
+  }
+ ]
+}
