@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aegis-lib-power-outage"
-version = "0.1.0"
+version = "0.1.1"
 description = "停電情報 (一般送配電事業者10社の公開ページ) の取り込みライブラリ (Python 版、Aegis ハブ種別ライブラリ)"
 requires-python = ">=3.11"
 dependencies = ["aegis-lib-core>=0.1.0"]
