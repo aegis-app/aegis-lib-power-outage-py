@@ -3,7 +3,7 @@
 停電情報 (一般送配電事業者10社の公開ページ) の取り込みライブラリの
 Python 版。Node 版 `aegis-lib-power-outage` の移植で、外部の開発者が
 自分のプログラムへ解析処理を組み込めるよう、両言語で同じ挙動を
-提供する (二言語方針は `../SPLIT-PLAN.md` 参照)。
+提供する (二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)。
 
 対象事業者: 東京電力パワーグリッド / 北海道電力ネットワーク /
 東北電力ネットワーク / 北陸電力送配電 / 中部電力パワーグリッド /
